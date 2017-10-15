@@ -1,1 +1,1 @@
-Welcome to the - wiki!
+最新好看视频最新地址http://www.fhhsc.com
